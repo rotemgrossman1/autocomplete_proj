@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>In-Memory Autocomplete Dictionary</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <form id="add-word-form">
+            <div class="input-group">
+                <input type="text" id="word-input" placeholder="Enter a word to add to dictionary">
+                <button type="submit" id="add-btn">Add Word</button>
+            </div>
+        </form>
+
+        <div id="status-alert" class="alert hidden"></div>
+
+        <form id="search-form">
+            <div class="search-wrapper">
+                <input type="text" id="search-input" placeholder="Start typing to see suggestions...">
+                
+                <ul id="suggestions-list" class="suggestions-dropdown hidden">
+                    </ul>
+            </div>
+        </form>
+
+        <div class="counter-card">
+            <span id="word-count" class="counter-number">0</span>
+            <span class="counter-label">Words in Dictionary</span>
+        </div>
+    </div>
+<script src="AutoCompleteTrie.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -101,6 +101,3 @@ class AutoCompleteTrie{
 
 }
 
-
-// At the bottom of AutoCompleteTrie.js
-module.exports = AutoCompleteTrie;

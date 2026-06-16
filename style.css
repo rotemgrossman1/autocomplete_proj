@@ -1,0 +1,52 @@
+/* Ensures form elements expand correctly across the application container width */
+#add-word-form, #search-form {
+    width: 100%;
+    display: block;
+}
+
+/* Enhances accessibility focus rings for interactive fields */
+input[type="text"]:focus {
+    border-color: #6366f1;
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.15);
+}
+
+/* 1. The wrapper must be relative so the dropdown knows where to attach itself */
+.search-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+/* 2. The dropdown list floats absolutely beneath the input */
+.suggestions-dropdown {
+    position: absolute;
+    top: 100%; /* Places it directly below the input box */
+    left: 0;
+    width: 100%;
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 0 0 4px 4px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    z-index: 10; /* Ensures it floats on top of cards/counters below it */
+    max-height: 200px; /* Limits size if there are too many words */
+    overflow-y: auto;  /* Adds a scrollbar if the list is long */
+}
+
+/* 3. Styling individual suggestion items */
+.suggestions-dropdown li {
+    padding: 10px;
+    cursor: pointer;
+    color: #333;
+}
+
+/* Hover effect for a nice interactive feel */
+.suggestions-dropdown li:hover {
+    background-color: #f0f0f0;
+}
+
+/* 4. The utility class to hide/show the box reactively */
+.hidden {
+    display: none !important;
+}
