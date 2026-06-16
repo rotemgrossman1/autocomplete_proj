@@ -50,3 +50,24 @@ input[type="text"]:focus {
 .hidden {
     display: none !important;
 }
+/* Base styles for your alert box */
+.alert {
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+/* Red styling for validation errors */
+.alert.error {
+    background-color: #fde8e8;
+    color: #e53e3e;
+    border: 1px solid #f8b4b4;
+}
+
+/* Green styling for successful additions */
+.alert.success {
+    background-color: #def7ec;
+    color: #03543f;
+    border: 1px solid #bcf0da;
+}
